@@ -2,15 +2,17 @@ Welcome to the gestor-alumnos wiki!
 
 🧩 Parte 1 – Creación del proyecto local
 
-> > > 1. Crea una carpeta de trabajo llamada `gestor_notas`.
+* * * > > > 1. Crea una carpeta de trabajo llamada `gestor_notas`.
 
-> > > 2. Dentro de la carpeta, crea un archivo llamado **`notas.py`** con una estructura básica que muestre una lista de alumnos y sus notas.
+* * * > > > 2. Dentro de la carpeta, crea un archivo llamado **`notas.py`** con una estructura básica que muestre una lista de alumnos y sus notas.
 
-> > > 3. Inicializa un repositorio **Git** en la carpeta del proyecto.
+* * * > > > 3. Inicializa un repositorio **Git** en la carpeta del proyecto.
 
-> > > 4. Realiza tu **primer commit** con la versión inicial del programa.
+* * * > > > 4. Realiza tu **primer commit** con la versión inicial del programa.
 
-> > > ---
+* * * > > > ---
+* * * ***
+
 
  🧩 Parte 2 – Crear una nueva funcionalidad en una rama
 
